@@ -581,6 +581,15 @@
 			]
 		},
 		{
+			"title": "FixList Accessibility & SEO Checker",
+			"description": "Runs axe-core WCAG 2.1 and 2.2 AA checks on the open page, outlines failing elements and explains each issue in plain words. Runs locally, no account.",
+			"additional": "FixList",
+			"url": "https://chromewebstore.google.com/detail/hdolnigndcnelebbmclcmppjljibpjml",
+			"browsers": [
+				"Chrome"
+			]
+		},
+		{
 			"title": "Fontonic - Change Fonts",
 			"description": "Change fonts of any website with your locally installed fonts!",
 			"additional": "amkhrjee",
